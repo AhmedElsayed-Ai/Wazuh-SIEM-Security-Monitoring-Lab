@@ -32,7 +32,13 @@ flowchart LR
 | Ubuntu baseline OpenVAS report | 13 non-log findings |
 | Ubuntu retest OpenVAS report | 9 non-log findings |
 
-See [technical case notes](docs/monitoring-and-hardening.md). The findings above are documented from original academic artifacts. Original PDF and PNG files are not yet attached to this repository.
+See [technical case notes](docs/monitoring-and-hardening.md). The findings above are documented from original academic artifacts. Original PDF and full-size PNG files are not yet attached to this repository.
+
+### Terminal evidence — captured agent status
+
+![Cropped terminal evidence from original screenshot](screenshots/wazuh-agent-status-crop.png)
+
+This is a cropped, monochrome derivative of the original screenshot, showing the manager status, enrollment-port check, and agent list.
 
 ## Skills demonstrated
 
