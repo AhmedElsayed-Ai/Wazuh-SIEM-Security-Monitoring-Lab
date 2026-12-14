@@ -258,3 +258,7 @@ The following files supplement the original reports and screenshots. Configurati
 ## Scope and limitations
 
 This is a focused case study within the same academic cybersecurity project. The available evidence supports service recovery, point-in-time agent connectivity and security hardening, but not continuous alert ingestion, event correlation, custom detection rules, SOC incident handling or restored historical event data. Residual scanner findings and operating-system integrity concerns remained. The PDF portfolio copies remove a scanner-probe password marker. No credentials are published.
+
+## Published evidence index
+
+[View every published PDF and PNG, with file sizes and integrity hashes](docs/published-evidence-index.md). The index links directly to the retained evidence files.
