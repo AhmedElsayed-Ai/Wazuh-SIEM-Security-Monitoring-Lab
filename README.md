@@ -220,6 +220,12 @@ The default filtered task summary showed a 0.0 (Log) result, but a detailed repo
 | Dashboard API | HTTP 401 without authentication | Tested endpoint only |
 | Historical index data | Recovery not verified | Old data retained separately |
 
+### 5.4 Service acceptance evidence from the original test logs
+
+The newly reviewed logs independently corroborate TCP 1514 open, TCP 1515 closed, HTTP 401 authentication rejection and the scoped TLS protocol results. A non-empty TLS output logfile error is distinguished from endpoint failure; the separately dated test completed.
+
+[Layered service acceptance and recovery boundaries](docs/service-acceptance.md) · [Parent project original-log evidence](https://github.com/AhmedElsayed-Ai/Enterprise-Cybersecurity-Assessment-Lab/blob/main/evidence/selected-validation-output.txt)
+
 ## Phase 6 — Final outcomes and operational lessons
 
 The project produced a functioning monitoring service configuration at the documented verification points, two connected Windows endpoints, reduced enrollment exposure, independent network validation and before/after vulnerability evidence. It also exposed the operational importance of checking application dependencies rather than relying on a single service-status indicator.
