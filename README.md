@@ -262,3 +262,9 @@ This is a focused case study within the same academic cybersecurity project. The
 ## Published evidence index
 
 [View every published PDF and PNG, with file sizes and integrity hashes](docs/published-evidence-index.md). The index links directly to the retained evidence files.
+
+## Languages, tools and evidence status
+
+**Languages and file formats:** Bash, XML configuration, Linux sysctl, CSV, SVG, Mermaid, Markdown.
+
+Two PDF copies and two PNG screenshots from the autumn case are indexed; the March baseline is documented in CSV and a clearly labeled reconstructed SVG. The five-VM autumn environment and its overlapping PDFs are shared with the parent cybersecurity case, not counted twice.
