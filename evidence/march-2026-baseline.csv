@@ -1,0 +1,13 @@
+date,view,metric,value
+2026-03-05,CIS,checks,482
+2026-03-05,CIS,passed,124
+2026-03-05,CIS,failed,349
+2026-03-05,CIS,not_applicable,9
+2026-03-05,CIS,displayed_score_percent,26
+2026-03-05,FIM,files,12
+2026-03-05,FIM,registry_entries,7611
+2026-03-05,Vulnerability Detection,critical,0
+2026-03-05,Vulnerability Detection,high,0
+2026-03-05,Vulnerability Detection,medium,1
+2026-03-05,Vulnerability Detection,low,0
+2026-03-05,Vulnerability Detection,pending,0
