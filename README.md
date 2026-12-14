@@ -237,6 +237,16 @@ Recommended ongoing operations include daily agent and dashboard health checks, 
 - [Monitoring and hardening notes](docs/monitoring-and-hardening.md)
 - [Parent enterprise cybersecurity project](https://github.com/AhmedElsayed-Ai/Enterprise-Cybersecurity-Assessment-Lab)
 
+## Configuration excerpts and verification scripts
+
+The following files supplement the original reports and screenshots. Configuration excerpts reflect documented lab settings. The standalone scripts were assembled for the portfolio after the project; they are not original standalone scripts or newly executed tests. The historical outcomes remain supported by the project evidence, not by the existence of these scripts. Configuration excerpts are not complete deployment files.
+
+| File | Provenance |
+| --- | --- |
+| [Wazuh enrollment configuration](configs/wazuh/enrollment-fragment.xml) | Documented ossec.conf excerpt |
+| [Linux TCP timestamp configuration](configs/linux/99-disable-tcp-timestamps.conf) | Documented configuration excerpt |
+| [Wazuh health review](scripts/wazuh-health-review.sh) | Reconstructed read-only verification aid |
+
 ## Scope and limitations
 
 This is a focused case study within the same academic cybersecurity project. The available evidence supports service recovery, point-in-time agent connectivity and security hardening, but not continuous alert ingestion, event correlation, custom detection rules, SOC incident handling or restored historical event data. Residual scanner findings and operating-system integrity concerns remained. The PDF portfolio copies remove a scanner-probe password marker. No credentials are published.
