@@ -43,6 +43,12 @@ flowchart LR
 
 Linux service administration, endpoint agent management, security monitoring infrastructure, service exposure review, vulnerability remediation and retesting, security documentation.
 
+## Technical deep dive
+
+The expanded case study documents the enrollment exposure, endpoint connectivity, SSH and TLS hardening, dashboard/indexer recovery, preserved historical data and outstanding package integrity issues. It distinguishes restored service availability from verified data recovery.
+
+**[Detailed technical case study and troubleshooting](docs/technical-case-study.md)**
+
 ## Limitations
 
 The captured agent status establishes connectivity at that point, not continuous alert ingestion or detection effectiveness. No dashboard event correlation, detection rule authoring or SOC incident response is claimed. The scan still contains findings. This is an academic case study, not a second independent deployment or production experience. PDF copies have a scanner-probe password marker removed.
