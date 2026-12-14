@@ -1,0 +1,6 @@
+<!-- Ahmed Elsayed — IT3B academic lab. Documented ossec.conf fragment.
+     Not a complete configuration. Enrollment was disabled AFTER onboarding.
+     Do not replace an existing ossec.conf with this fragment. -->
+<auth>
+  <disabled>yes</disabled>
+</auth>
