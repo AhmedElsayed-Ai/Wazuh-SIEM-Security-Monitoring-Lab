@@ -10,6 +10,14 @@ The principal challenge was balancing security with availability: closing an unn
 
 This case study represents academic hands-on experience, not a separate production deployment or professional SOC incident response assignment.
 
+## Earlier security fundamentals exercise — March 2026
+
+![Reconstructed March 2026 Wazuh baseline](assets/march-2026-baseline.svg)
+
+A separate early exercise documented 482 CIS checks (124 passed, 349 failed, 9 not applicable; 26% displayed score), 12 FIM files, 7,611 registry entries and one Medium vulnerability result. These counts are not comparable with the later OpenVAS results.
+
+[Early exercise evidence and assignment scope](docs/march-2026-security-fundamentals.md) · [Structured baseline data](evidence/march-2026-baseline.csv)
+
 ## Project navigation
 
 - [Phase 1 — Monitoring infrastructure and endpoint setup](#phase-1--monitoring-infrastructure-and-endpoint-setup)
