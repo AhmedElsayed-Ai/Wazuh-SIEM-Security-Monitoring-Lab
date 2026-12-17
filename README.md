@@ -2,6 +2,8 @@
 
 **Ahmed Elsayed | triOS College — IT3B Cybersecurity Final Project | October–November 2026**
 
+[Ahmed Elsayed — Personal Website & Technical Portfolio](https://ahmedelsayed-ai.github.io/AhmedElsayed-Ai/)
+
 ## Project overview
 
 This project is the monitoring and service-recovery workstream of my five-VM enterprise cybersecurity academic lab. I configured and investigated a Wazuh environment on Ubuntu 24.04 LTS, verified Windows endpoint connectivity, dealt with indexer and dashboard availability problems, reduced unnecessary enrollment exposure, hardened host and transport settings, and retested the resulting configuration.
